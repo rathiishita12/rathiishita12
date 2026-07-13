@@ -1,8 +1,6 @@
 # Hi, I'm Ishita Rathi 👋
 
-🎓 B.Tech CS undergrad @ Galgotias College of Engineering & Technology (2026)  
-📍 Greater Noida, India  
-💼 Software Developer Trainee @ Tech2Globe Web Solutions  
+🎓 B.Tech CS graduate @ Galgotias College of Engineering & Technology (2026)   
 🌱 Passionate about **AI/ML | Generative AI | Full-Stack Development**
 
 ---
